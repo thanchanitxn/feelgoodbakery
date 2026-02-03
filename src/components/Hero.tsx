@@ -17,7 +17,6 @@ const Hero = () => {
         className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat transition-transform duration-1000"
         style={{ 
           backgroundImage: "url('/hero.jpg')", 
-          filter: 'brightness(0.7)' 
         }}
       />
       

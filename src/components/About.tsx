@@ -6,16 +6,16 @@ const About = () => {
       <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 items-center">
         {/* คอลัมน์ 1: รูปแนวตั้ง */}
         <div className="h-[500px] bg-gray-300 rounded-lg overflow-hidden">
-          <img src="/chef-1.jpg" className="w-full h-full object-cover" alt="Chef" />
+          <img src="/pl.png" className="w-full h-full object-cover" alt="Chef" />
         </div>
         
         {/* คอลัมน์ 2: รูปเล็ก 2 รูป */}
         <div className="flex flex-col gap-8">
           <div className="h-[235px] bg-gray-300 rounded-lg overflow-hidden">
-             <img src="/bake-1.jpg" className="w-full h-full object-cover" alt="Baking" />
+             <img src="/ab1.jpg" className="w-full h-full object-cover" alt="Baking" />
           </div>
           <div className="h-[235px] bg-gray-300 rounded-lg overflow-hidden">
-             <img src="/meat-1.jpg" className="w-full h-full object-cover" alt="Ingredients" />
+             <img src="/ab2.jpg" className="w-full h-full object-cover" alt="Ingredients" />
           </div>
         </div>
 

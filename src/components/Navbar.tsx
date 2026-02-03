@@ -11,7 +11,6 @@ const Navbar = () => {
     { name: "Contact", id: "contact" },
   ];
 
-  // ฟังก์ชันสำหรับการ Scroll แบบสมูท
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
@@ -23,21 +22,23 @@ const Navbar = () => {
   };
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-black/60 backdrop-blur-md border-b border-white/10">
-      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+    // ปรับ bg-black/60 เป็น bg-transparent และเอา border-b ออก
+    <nav className="fixed top-0 w-full z-50 bg-transparent transition-all duration-300">
+      <div className="max-w-7xl mx-auto px-10 h-24 flex items-center justify-between">
         <div 
-          className="text-2xl font-bold text-white tracking-tighter cursor-pointer"
+          className="text-3xl font-bold text-white tracking-tight cursor-pointer"
           onClick={() => scrollToSection("home")}
         >
-          Feel <span className="text-orange-400">Good</span> Bakery
+          Feel <span className="text-[#d4a373]">Good</span> Bakery
         </div>
         
-        <div className="hidden md:flex gap-8">
+        <div className="hidden md:flex gap-10">
           {navLinks.map((link) => (
             <button
               key={link.id}
               onClick={() => scrollToSection(link.id)}
-              className="text-sm font-medium text-gray-300 hover:text-white transition-colors cursor-pointer uppercase tracking-widest"
+              // ปรับสีตัวอักษรให้ขาวนวล และเพิ่ม tracking-wide ให้ดูแพงแบบในรูป
+              className="text-[15px] font-normal text-white/90 hover:text-white transition-colors cursor-pointer tracking-wide"
             >
               {link.name}
             </button>
