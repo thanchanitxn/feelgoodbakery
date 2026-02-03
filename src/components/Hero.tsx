@@ -43,7 +43,7 @@ const Hero = () => {
             whileHover={{ scale: 1.05, backgroundColor: "rgba(255,255,255,0.1)" }}
             whileTap={{ scale: 0.95 }}
             onClick={scrollToContact}
-            className="mt-4 px-12 py-3 border-[1.5px] border-white/80 rounded-full text-2xl font-cursive text-white hover:border-white transition-all shadow-lg"
+            className="mt-4 px-12 py-3 border-[1.5px] border-white/80 rounded-full text-2xl font-sans text-white hover:border-white transition-all shadow-lg"
           >
             Contact Us
           </motion.button>
