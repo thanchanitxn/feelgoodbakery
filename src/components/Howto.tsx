@@ -41,7 +41,7 @@ const HowTo = () => {
       
       {/* ภาพแป้งขนมปังด้านล่าง */}
       <div className="mt-20 max-w-5xl mx-auto h-[300px] rounded-3xl overflow-hidden shadow-2xl">
-        <img src="/flour-bg.jpg" className="w-full h-full object-cover" alt="Baking process" />
+        <img src="/howto.jpg" className="w-full h-full object-cover" alt="Baking process" />
       </div>
     </section>
   );
